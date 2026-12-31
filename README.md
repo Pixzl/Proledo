@@ -89,7 +89,7 @@ Every style is checked for how bright it gets on average and how evenly the ligh
 
 Grab `Proledo.zip` from the [latest release](https://github.com/Pixzl/Proledo/releases/latest), unzip it and move Proledo to your Applications folder.
 
-The app isn't notarized yet, so macOS blocks it on first launch. Right-click it and choose **Open**, or run:
+The app isn't notarized yet, so macOS blocks it on first launch. Try to open it once, then go to **System Settings → Privacy & Security** and click **Open Anyway**. Or run:
 
 ```bash
 xattr -dr com.apple.quarantine /Applications/Proledo.app
